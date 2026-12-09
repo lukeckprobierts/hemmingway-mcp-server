@@ -156,6 +156,15 @@ Add a remote MCP server with URL `https://hemmingway.io/api/mcp` and sign in wit
 
 ---
 
+## Interactive Tools
+
+- [MCP Config Generator](https://cloud.hemmingway.io/tools/mcp-config-generator/) — Generate valid MCP client configurations (Remote OAuth & local `npx` stdio)
+- [BYOK Config Generator](https://cloud.hemmingway.io/tools/byok-config-generator/) — Generate ready-to-paste `https://cloud.hemmingway.io/v1` configs for editors, agents, and SDKs
+- [Prompt Caching Savings Calculator](https://cloud.hemmingway.io/tools/prompt-caching-calculator/) — Estimate multi-turn coding-agent caching savings (`$0.06/1M` cached on `qwen4-35b`)
+- [LLM Throughput & Latency Calculator](https://cloud.hemmingway.io/tools/llm-throughput-calculator/) — Compare wall-clock decode latency at 1,500 tok/s (`qwen4-35b`) vs standard 75 tok/s endpoints
+
+---
+
 ## Development & Tests
 
 ```bash
