@@ -1,5 +1,7 @@
 # hemmingway-mcp-server
 
+[![lukeckprobierts/hemmingway-mcp-server MCP server](https://glama.ai/mcp/servers/lukeckprobierts/hemmingway-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/lukeckprobierts/hemmingway-mcp-server)
+
 Zero-dependency Node.js (`>=18`) stdio [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **Hemmingway Cloud** (`qwen4-35b` at 1,500 tok/s), **Hemmingway Writing** (`hemmingway-1.5`), and offline AI-cliché scanning.
 
 > **Prefer keyless OAuth without an API key?**
@@ -164,3 +166,9 @@ npm pack --dry-run
 ## License
 
 MIT — see [LICENSE](./LICENSE).
+
+## Try it on Glama
+
+[![lukeckprobierts/hemmingway-mcp-server MCP server](https://glama.ai/mcp/servers/lukeckprobierts/hemmingway-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/lukeckprobierts/hemmingway-mcp-server)
+
+Inspect all exposed MCP tools, view the live quality score, and test the server online using [MCP Inspector on Glama](https://glama.ai/mcp/inspector): **[glama.ai/mcp/servers/lukeckprobierts/hemmingway-mcp-server](https://glama.ai/mcp/servers/lukeckprobierts/hemmingway-mcp-server)**.
