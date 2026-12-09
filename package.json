@@ -1,0 +1,43 @@
+{
+  "name": "hemmingway-mcp-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency stdio MCP server for Hemmingway Cloud (qwen4-35b at 1,500 tok/s), Hemmingway Writing (hemmingway-1.5), and offline AI-cliche scanning.",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "exports": {
+    ".": "./src/server.mjs"
+  },
+  "bin": {
+    "hemmingway-mcp-server": "./bin/hemmingway-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/hemmingway-mcp.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hemmingway",
+    "qwen4",
+    "llm",
+    "writing",
+    "claude-desktop",
+    "cursor",
+    "stdio"
+  ],
+  "homepage": "https://hemmingway.io/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lukeckprobierts/hemmingway-mcp-server.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
