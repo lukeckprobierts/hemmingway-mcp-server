@@ -181,3 +181,11 @@ MIT — see [LICENSE](./LICENSE).
 [![lukeckprobierts/hemmingway-mcp-server MCP server](https://glama.ai/mcp/servers/lukeckprobierts/hemmingway-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/lukeckprobierts/hemmingway-mcp-server)
 
 Inspect all exposed MCP tools, view the live quality score, and test the server online using [MCP Inspector on Glama](https://glama.ai/mcp/inspector): **[glama.ai/mcp/servers/lukeckprobierts/hemmingway-mcp-server](https://glama.ai/mcp/servers/lukeckprobierts/hemmingway-mcp-server)**.
+
+## Cloud Inference Guides & Tools
+
+- [RAG vs Fine-Tuning vs 1M Prefix Caching](https://cloud.hemmingway.io/blog/rag-vs-fine-tuning/) — Build cost & `$0.06/1M` cache read math
+- [Claude Code Pricing vs 1,500 tok/s BYOK](https://cloud.hemmingway.io/blog/claude-code-pricing/) — Starter (`$7.50/mo`) & Pro (`$24/mo`) token math
+- [GLM-5 vs Qwen4 35B for Coding Agents](https://cloud.hemmingway.io/compare/glm-5-2-vs-qwen4-35b/) — 1,500 tok/s always-warm FP8 & 1M context comparison
+- [OpenClaw & Coding Agent Alternatives](https://cloud.hemmingway.io/compare/openclaw-alternatives/) — Hermes, NanoClaw, OpenCode & Cline benchmarks
+- [BYOK Config Generator](https://cloud.hemmingway.io/tools/byok-config-generator/) · [MCP Config Generator](https://cloud.hemmingway.io/tools/mcp-config-generator/)
