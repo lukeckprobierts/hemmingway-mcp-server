@@ -1,5 +1,7 @@
 # hemmingway-mcp-server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lukeckprobierts-hemmingway-mcp-server-3f43f5b0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lukeckprobierts-hemmingway-mcp-server-3f43f5b0)
+
 [![lukeckprobierts/hemmingway-mcp-server MCP server](https://glama.ai/mcp/servers/lukeckprobierts/hemmingway-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/lukeckprobierts/hemmingway-mcp-server)
 
 Zero-dependency Node.js (`>=18`) stdio [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **Hemmingway Cloud** (`qwen4-35b` at 1,500 tok/s), **Hemmingway Writing** (`hemmingway-1.5`), and offline AI-cliché scanning.
